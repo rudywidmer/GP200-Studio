@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "GP-200 Web Editor",
+  "short_name": "GP-200 Web Editor",
+  "description": "Editeur de presets pour le Valeton GP-200 : tout se passe dans le navigateur.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120e0b",
+  "theme_color": "#120e0b",
+  "lang": "fr",
+  "categories": ["music", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
